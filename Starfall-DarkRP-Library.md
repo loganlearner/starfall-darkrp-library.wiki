@@ -29,7 +29,10 @@ player:giveMoney(number amount)
 Money Request (SERVER SIDE ONLY)
 ```lua
 -- Request money from a player
-player:requestMoney(amount, *optional* function callbackSuccess, *optional* function callbackFail(reason))
+player:requestMoney(title, amount, 
+    *optional* function callbackSuccess(title, player, amount),
+    *optional* function callbackFail(reason)
+)
 ```
 
 ***
