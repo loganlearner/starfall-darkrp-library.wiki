@@ -34,6 +34,7 @@ player:requestMoney(title, amount,
     *optional* function callbackFail(reason)
 )
 ```
+*NOTE: You can pass a falsey value for the title to use the default title*
 
 ***
 
